@@ -1,6 +1,12 @@
-# Penetration-testing-AI（精简版）
+<div align="center">
 
-[中文](README_CN.md) | [English](README.md)
+# Penetration-testing-AI
+
+**AI 驱动的可审计渗透测试工作台（精简版）**
+
+**简体中文** &nbsp;·&nbsp; [English](./README.md)
+
+</div>
 
 AI 驱动的渗透测试工作台：把自然语言意图转成可审计的渗透测试动作。基于 Go 构建，内置 Eino 单智能体、MCP 工具集成、角色化提示词与 Skills，工具执行全程可观测。
 

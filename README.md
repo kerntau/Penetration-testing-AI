@@ -1,8 +1,14 @@
-# Penetration-testing-AI (Lean Edition)
+<div align="center">
 
-[中文](README_CN.md) | [English](README.md)
+# Penetration-testing-AI
 
-An AI-driven 渗透测试 workbench: turn natural-language intent into auditable 渗透测试 actions. Built in Go with an Eino single agent, MCP tool integration, role-scoped prompts and Skills, with every tool execution observable.
+**AI-Driven Auditable Penetration Testing Workbench (Lean Edition)**
+
+[简体中文](./README_CN.md) &nbsp;·&nbsp; **English**
+
+</div>
+
+An AI-driven penetration testing workbench: turn natural-language intent into auditable pentest actions. Built in Go with an Eino single agent, MCP tool integration, role-scoped prompts and Skills, with every tool execution observable.
 
 > [!IMPORTANT]
 > Use only against systems you own or are explicitly authorized in writing to test. This edition runs **without authentication**: deploy it on an internal or otherwise controlled network, never on the public internet.
